@@ -97,18 +97,41 @@ public class Exemple {
 }
 ```
 
+Absolument, voici une mise à jour de la section "Commentaires" pour inclure des informations sur les conventions JavaDoc :
+
 ## Commentaires
 
 Utilisez des commentaires pour expliquer des parties complexes du code ou pour fournir des informations sur la logique. Les commentaires doivent être clairs et concis.
 
-```java
-// Ceci est un commentaire sur une seule ligne
+- **Commentaires sur une seule ligne :** Utilisez deux barres obliques pour les commentaires sur une seule ligne.
 
-/*
-   Ceci est un commentaire
-   sur plusieurs lignes
-*/
-```
+   ```java
+   // Ceci est un commentaire sur une seule ligne
+   ```
+
+- **Commentaires sur plusieurs lignes :** Utilisez `/* ... */` pour les commentaires sur plusieurs lignes.
+
+   ```java
+   /*
+      Ceci est un commentaire
+      sur plusieurs lignes
+   */
+   ```
+
+- **JavaDoc :** Pour documenter vos classes, méthodes, champs, et autres éléments, suivez les conventions JavaDoc. Utilisez des balises comme `@param`, `@return`, et `@throws` pour fournir des informations détaillées.
+
+   ```java
+   /**
+    * Cette méthode effectue une tâche spécifique.
+    * @param parametre1 Description du premier paramètre.
+    * @param parametre2 Description du deuxième paramètre.
+    * @return Description de la valeur de retour.
+    * @throws UneException si une erreur se produit.
+    */
+   public int maMethode(int parametre1, String parametre2) throws UneException {
+       // code de la méthode
+   }
+   ```
 
 ## Convention des accolades
 
